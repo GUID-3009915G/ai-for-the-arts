@@ -2,7 +2,7 @@
 
 GUID: 3009915G
 
-This portfolio focuses on how choices in computing and editing affect people's understanding of creative and cultural materials. I have selected three tasks that can demonstrate these choices. An excerpt ofrom Shakespare's Sonnet 18 shows how word-counting rules affect the results; and the design of Chinese paper-cutting dissemination demonstrates how the editor's judgement influences the information readers obtain from AI-assisted drafts. 
+This portfolio focuses on how choices in computing and editing affect people's understanding of creative and cultural materials. I have selected three tasks that can demonstrate these choices. An excerpt from Shakespeare's Sonnet 18 shows how word-counting rules affect the results; and the design of Chinese paper-cutting dissemination demonstrates how the editor's judgement influences the information readers obtain from AI-assisted drafts. 
 
 ## Notebooks structure
 
