@@ -32,10 +32,14 @@ This portfolio focuses on how choices in computing and editing affect people's u
 
 ### 3. [Designing an LLM-assisted application with sharing Chinese paper-cutting example](https://github.com/LindaGong77/ai-for-the-arts/blob/main/03_LLM_design_with_Chinese_paper-cutting.ipynb)
 
-- <b>Defining the application.</b> An input–output table and a workflow diagram show how the user supplies sources, sets the target audience and identifies essential cultural context. The choice of Chinese paper-cutting as a case study is due to the fact that the region where the works are located and their purpose can influence how readers understand them.
+- <b>Application design</b><br>
+An input–output table and a workflow diagram show how the user supplies sources, sets the target audience and identifies essential cultural context. The choice of Chinese paper-cutting as a case study is due to the fact that the region where the works are located and their purpose can influence how readers understand them.
 
-- <b>Explaining generation and revision.</b> A flowchart and an interaction table show how a trained model generates a draft and how the user’s feedback becomes part of the next request. This section explains why the revised draft still needs to be verified against its original source.
+- <b>Explaining generation and revision</b><br>
+A flowchart and an interaction table show how a trained model generates a draft and how the user’s feedback becomes part of the next request. This section explains why the revised draft still needs to be verified against its original source.
 
-- <b>Comparing formats and editorial choices.</b> Illustrative drafts for a video script, an image caption and a longer post show what each format can convey. On one hand, such comparisons help to clearly identify which information should be retained when trying to reduce the length of the text. On the other hand, it further explains which claims need to be supported by information about specific work.
+- <b>Comparing formats and editorial choices</b><br>
+Illustrative drafts for a video script, an image caption and a longer post show what each format can convey. On one hand, such comparisons help to clearly identify which information should be retained when trying to reduce the length of the text. On the other hand, it further explains which claims need to be supported by information about specific work.
 
-- <b>Design discussion and reflection.</b> Discussing with peers and starting the caption with a question to attract readers. And then the video shows the same work and introduces the purpose of the record with the long post, which explains the relevant cultural background. The discussion shows how the formats could work together for readers new to paper-cutting and the reflection considers how source coverage and editorial judgement affect the answer those readers receive.
+- <b>Design discussion and reflection</b><br>
+Discussing with peers and starting the caption with a question to attract readers. And then the video shows the same work and introduces the purpose of the record with the long post, which explains the relevant cultural background. The discussion shows how the formats could work together for readers new to paper-cutting and the reflection considers how source coverage and editorial judgement affect the answer those readers receive.
