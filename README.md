@@ -2,7 +2,7 @@
 
 GUID: 3009915G
 
-This portfolio focuses on how choices in computing and editing affect people's understanding of creative and cultural materials. I have selected three tasks that can demonstrate these choices. An excerpt from Shakespeare's Sonnet 18 shows how word-counting rules affect the results; and the design of Chinese paper-cutting dissemination demonstrates how the editor's judgement influences the information readers obtain from AI-assisted drafts. 
+This portfolio focuses on how choices in computing and editing affect people's understanding of creative and cultural materials. I have selected three tasks that can demonstrate these choices. An excerpt from Shakespeare's Sonnet 18 shows how word-counting rules affect the results; and the design of Chinese paper-cutting dissemination demonstrates how the editor's judgement influences the information readers obtain from AI-assisted drafts.
 
 ## Notebooks structure
 
@@ -20,7 +20,8 @@ The example art art, Art! tests how the program handles capitalisation and punct
 - <b>Processing parallel word frequencies and generate graphs</b><br>
 The task showcase identifies four words tied for the highest frequency and displays the leading counts in a bar chart.
 
-- <b>Reflection.</b> Debugging the notebook shows how imports and cell execution order affect reproducibility. The reflection also considers how choices about what counts as a word shape the final chart.
+- <b>Reflection</b><br>
+Debugging the notebook shows how imports and cell execution order affect reproducibility. The reflection also considers how choices about what counts as a word shape the final chart.
 
 ### 2. [Explore image data with Python](https://github.com/LindaGong77/ai-for-the-arts/blob/main/02_image_data_with_python.ipynb)
 
@@ -32,9 +33,6 @@ The notebook examines the image dimensions, colour channels, data type and obser
 
 - <b>Changing pixel values and comparing results</b><br>
 Scaling each RGB channel value to two-thirds of its original value produces a darker image and lowers the mean RGB value by approximately 33.33%. The side-by-side images and numerical results connect a visible change to a calculation the reader can check.
-
-- <b>Critically reviewing AI assistance</b><br>
-A Copilot response is checked against Matplotlib’s documentation on RGB input. This example demonstrates how a seemingly reasonable technical explanation can describe an optional numerical conversion as a necessary step.
 
 - <b>Reflection</b><br>
 The notebook considers how calculation precision, the choices made during display and measurement criteria affect the interpretation of results. The image comparisons help readers determine what changes have occurred in the images.
@@ -52,3 +50,11 @@ Illustrative drafts for a video script, an image caption and a longer post show 
 
 - <b>Design discussion and reflection</b><br>
 The caption invites newcomers to ask what a paper-cut was used for, while the video and longer post develop an answer using the available sources.
+
+### [Critical reflection on AI assistance](https://github.com/LindaGong77/ai-for-the-arts/blob/main/02_image_data_with_python.ipynb)
+
+- This section reflects on the role of AI assistance in the portfolio (before reflection part in [Explore image data with Python](https://github.com/LindaGong77/ai-for-the-arts/blob/main/02_image_data_with_python.ipynb)).
+
+### [References](https://github.com/LindaGong77/ai-for-the-arts/blob/main/References.md)
+
+- The notebooks identify the sources used for the poetry, image analysis and cultural design tasks.
