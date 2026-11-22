@@ -37,7 +37,7 @@ Scaling each RGB channel value to two-thirds of its original value produces a da
 - <b>Reflection</b><br>
 The notebook considers how calculation precision, the choices made during display and measurement criteria affect the interpretation of results. The image comparisons help readers determine what changes have occurred in the images.
 
-### 3. [Designing an LLM-assisted application with Chinese paper-cutting example](https://github.com/LindaGong77/ai-for-the-arts/blob/main/03_LLM_design_with_Chinese_paper-cutting.ipynb)
+### 3. [Designing a LLM-assisted application with Chinese paper-cutting example](https://github.com/LindaGong77/ai-for-the-arts/blob/main/03_LLM_design_with_Chinese_paper-cutting.ipynb)
 
 - <b>Application design</b><br>
 An input–output table and a workflow show how users set the target audience and identify cultural details to preserve, such as a paper-cut’s region and purpose.
