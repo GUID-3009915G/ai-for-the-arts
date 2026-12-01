@@ -51,6 +51,10 @@ Illustrative drafts for a video script, an image caption and a longer post show 
 - <b>Design discussion and reflection</b><br>
 The caption invites newcomers to ask what a paper-cut was used for, while the video and longer post develop an answer using the available sources.
 
+### AI tool use
+
+Microsoft Copilot was used to explore Python programming concepts, generate code suggestions and clarify unfamiliar instructions. Follow-up questions helped develop my understanding of the code and its underlying logic. I also reviewed and modified the suggested code according to the task requirements.
+
 ### [Critical reflection on AI assistance](https://github.com/LindaGong77/ai-for-the-arts/blob/main/02_image_data_with_python.ipynb)
 
 - This section reflects on the role of AI assistance in the portfolio (before reflection part in [Explore image data with Python](https://github.com/LindaGong77/ai-for-the-arts/blob/main/02_image_data_with_python.ipynb)).
